@@ -11,7 +11,7 @@ public class ShipmentDbContext : DbContext
     
     public DbSet<Shipment> Shipments => Set<Shipment>();
     
-    public DbSet<ShipmentStatusHistory> ShipmentStatusHistories => Set<ShipmentStatusHistory>();
+    public DbSet<ShipmentStatusHistory> ShipmentStatusHistory => Set<ShipmentStatusHistory>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
