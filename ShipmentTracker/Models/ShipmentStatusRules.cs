@@ -2,7 +2,8 @@ namespace ShipmentTracker.Models;
 
 public static class ShipmentStatusRules
 {
-    public static bool CanTranstion(
+    //The discard pattern ensures any invalid or unexpected enum values are safely rejected.
+    public static bool CanTransition(
         ShipmentStatus current,
         ShipmentStatus next)
     {
